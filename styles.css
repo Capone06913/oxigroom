@@ -466,14 +466,40 @@ a {
 }
 
 .hero--full .hero-copy {
-  width: min(1080px, 100%);
+  width: 100%;
   max-width: 100%;
   padding: 0;
   display: flex;
   flex-direction: column;
-  justify-content: flex-end;
   align-items: flex-start;
-  gap: 0;
+  justify-content: flex-end;
+}
+
+.hero--full .hero-lead {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  width: max-content;
+  max-width: 100%;
+  gap: 14px;
+}
+
+.hero--full .hero-lead h1 {
+  width: max-content;
+  max-width: 100%;
+}
+
+.hero--full .hero-note {
+  width: 0;
+  min-width: 100%;
+  max-width: none;
+  margin: 0;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.4;
+  text-wrap: balance;
+  color: rgba(255, 255, 255, 0.94);
+  text-shadow: 0 2px 14px rgba(13, 20, 22, 0.7);
 }
 
 .hero--full .hero-copy h1 {
@@ -494,11 +520,18 @@ a {
 }
 
 .hero--full .hero-bottom {
-  width: 100%;
   display: flex;
   align-items: flex-end;
   justify-content: flex-start;
-  gap: 16px;
+  gap: 20px;
+  max-width: 100%;
+}
+
+.hero--full .hero-bottom h1 {
+  flex: 0 0 auto;
+  width: max-content;
+  max-width: 100%;
+  min-width: 0;
 }
 
 .hero--full .hero-meta {
@@ -511,23 +544,22 @@ a {
 
 .hero--full .hero-sub {
   margin: 0;
-  font-size: clamp(19px, 1.5vw, 23px);
-  font-weight: 800;
-  line-height: 1.2;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.25;
   letter-spacing: 0;
   color: #FFFFFF;
-  max-width: 56ch;
+  max-width: none;
   text-shadow: 0 3px 18px rgba(13, 20, 22, 0.64);
 }
 
-.hero--full .hero-hook {
+.hero--full .hero-note p {
   margin: 0;
-  font-size: clamp(14px, 1.02vw, 15.5px);
+  font-size: 16px;
   font-weight: 500;
-  line-height: 1.38;
+  line-height: 1.45;
   color: rgba(255, 255, 255, 0.94);
-  max-width: 78ch;
-  text-shadow: 0 2px 14px rgba(13, 20, 22, 0.62);
+  text-shadow: 0 2px 14px rgba(13, 20, 22, 0.7);
 }
 
 .hero--full .hero-actions {
@@ -4130,8 +4162,10 @@ a.breed-card:hover {
   .hero--full .hero-copy {
     width: 100%;
     max-width: 100%;
+    display: flex;
+    flex-direction: column;
     justify-content: flex-end;
-    gap: 0;
+    gap: 16px;
   }
 
   .hero--full .hero-copy h1 {
@@ -4144,13 +4178,33 @@ a.breed-card:hover {
   }
 
   .hero--full .hero-bottom {
+    display: flex;
     flex-direction: column;
-    align-items: stretch;
+    align-items: flex-start;
     gap: 16px;
   }
 
   .hero--full .hero-meta {
     gap: 16px;
+  }
+
+  .hero--full .hero-lead {
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    gap: 14px;
+  }
+
+  .hero--full .hero-lead h1 {
+    width: auto;
+  }
+
+  .hero--full .hero-note {
+    flex: none;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    font-size: 15px;
   }
 
   .hero--full .hero-sub {
@@ -4160,11 +4214,10 @@ a.breed-card:hover {
     max-width: 44ch;
   }
 
-  .hero--full .hero-hook {
-    margin: 0;
-    font-size: 14px;
+  .hero--full .hero-note p {
+    font-size: 16px;
     line-height: 1.4;
-    max-width: 46ch;
+    max-width: none;
   }
 
   .hero--full .hero-actions {
