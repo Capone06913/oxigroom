@@ -18,7 +18,7 @@
   }
 
   function setDrop(drop, open) {
-    var button = drop.querySelector('.drop-btn');
+    var button = drop.querySelector('.drop-btn, .dogs-book-btn');
     var panel = drop.querySelector('.drop-panel');
     clearDropTimer(drop);
     drop.classList.toggle('is-open', open);
@@ -47,7 +47,7 @@
   }
 
   drops.forEach(function (drop) {
-    var button = drop.querySelector('.drop-btn');
+    var button = drop.querySelector('.drop-btn, .dogs-book-btn');
     var panel = drop.querySelector('.drop-panel');
     if (!button) return;
 
@@ -435,6 +435,34 @@
     }
     node.textContent = '0';
     requestAnimationFrame(tick);
+  });
+})();
+
+(function () {
+  var book = document.querySelector('.book');
+  if (!book) return;
+  var bookBtn = book.querySelector('.book-btn');
+  var bookPanel = book.querySelector('.book-panel');
+  if (!bookBtn || !bookPanel) return;
+
+  function setBook(open) {
+    book.classList.toggle('is-open', open);
+    bookBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    bookPanel.hidden = !open;
+  }
+
+  bookBtn.addEventListener('click', function (event) {
+    event.preventDefault();
+    event.stopPropagation();
+    setBook(!book.classList.contains('is-open'));
+  });
+
+  document.addEventListener('click', function (event) {
+    if (!book.contains(event.target)) setBook(false);
+  });
+
+  document.addEventListener('keydown', function (event) {
+    if (event.key === 'Escape') setBook(false);
   });
 })();
 

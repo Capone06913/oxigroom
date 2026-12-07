@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Unbounded:wght@800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=56">
+  <link rel="stylesheet" href="styles.css?v=84">
       <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -159,9 +159,16 @@
         </div>
       </nav>
       <div class="header-tools">
-        <a class="phone" href="tel:+79272266313">+7 927 226-63-13</a>
-        <a class="btn btn-sm btn-white" href="https://vk.ru/oxigroom_saratov">ВК</a>
-        <a class="btn btn-sm" href="https://max.ru/u/f9LHodD0cOKCS_yJAbNtXgjz-zbHqq-utoqnsSBWBrMc8lgUaSluBXdJNBs">MAX</a>
+        <div class="book">
+          <button class="btn btn-sm book-btn" type="button" aria-expanded="false" aria-controls="book-panel">Запись</button>
+          <div class="book-panel" id="book-panel" hidden>
+            <a class="book-call" href="tel:+79272266313">Позвонить<span>+7 927 226-63-13</span></a>
+            <a class="book-vk" href="https://vk.ru/oxigroom_saratov">ВКонтакте</a>
+            <a class="book-tg" href="https://t.me/oxigrooms">Telegram</a>
+            <a class="book-wa" href="https://wa.me/79272266313">WhatsApp</a>
+            <a class="book-max" href="https://max.ru/u/f9LHodD0cOKCS_yJAbNtXgjz-zbHqq-utoqnsSBWBrMc8lgUaSluBXdJNBs">Max</a>
+          </div>
+        </div>
       </div>
     </div>
   </header>
@@ -171,32 +178,21 @@
       <a class="back-link" href="index.html">← На главную ОксиГрум</a>
     </div>
 
-    <section class="service-hero">
+    <section class="service-hero dogs-text">
       <div>
         <h1>Тримминг собак в Саратове</h1>
         <p class="hero-lede">Когда жесткошёрстной собаке пора убрать созревшую шерсть руками, мы делаем тримминг собак в Саратове, чтобы новый волос рос плотным. Так работаем с джек-расселом, шнауцером, фокстерьером и жесткошёрстной таксой. Хаски и мягкую шерсть ведём на линьку или стрижку.</p>
-        <div class="hero-facts">
-          <div class="hero-fact">
-            <strong class="hero-fact-word">Руками</strong>
-            <span>жёсткая шерсть</span>
-          </div>
-          <div class="hero-fact">
-            <strong class="hero-fact-word">Шнауцер</strong>
-            <span>цвергшнауцер</span>
-          </div>
-          <div class="hero-fact">
-            <strong class="hero-fact-word">Джек</strong>
-            <span>рассел и фокс</span>
-          </div>
-        </div>
       </div>
       <div class="service-hero-gallery">
         <img src="https://oxigroom.ru/assets/img/trimming_02.jpg" alt="Жесткошёрстная такса во время тримминга в студии ОксиГрум">
-        <img src="https://oxigroom.ru/assets/img/trimming_01.jpg" alt="Джек-рассел-терьер после тримминга в Саратове">
+        <div class="service-hero-stack">
+          <img src="https://oxigroom.ru/assets/img/trimming_01.jpg" alt="Джек-рассел-терьер после тримминга в Саратове">
+          <img src="assets/works/taksa-trimming-saratov.webp" alt="Такса после тримминга в студии ОксиГрум">
+        </div>
       </div>
     </section>
 
-    <section class="section">
+    <section class="section dogs-notes">
       <div class="wrap">
         <div class="detail-grid">
         <div class="panel-in">
@@ -209,10 +205,10 @@
             <li><strong>Доработка</strong><span>Дорабатываем контур после снятия шерсти.</span></li>
             <li><strong>Когти и уши</strong><span>Укорачиваем когти и чистим уши в том же визите.</span></li>
           </ul>
-                    <div class="next-links">
+          <div class="next-links">
+                        <a class="btn btn-secondary btn-sm" href="gruming-sobak.html">Собаки</a>
+            <a class="btn btn-secondary btn-sm" href="gruming-koshek.html">Кошки</a>
             <a class="btn btn-secondary btn-sm" href="kompleksnyj-gruming.html">Комплекс</a>
-            <a class="btn btn-secondary btn-sm" href="gigienicheskij-gruming.html">Гигиена</a>
-            <a class="btn btn-secondary btn-sm" href="ekspress-linka.html">Линька</a>
           </div>
         </div>
 
@@ -224,8 +220,9 @@
             <li><strong>Кошкам тримминг не делают</strong><span>Услуга предназначена только для жесткошёрстных пород собак.</span></li>
             <li><strong>Цен на сайте нет</strong><span>Стоимость и готовность шерсти к триммингу обсуждаем в переписке.</span></li>
           </ul>
-                    <div class="next-links">
-            <a class="btn btn-secondary btn-sm" href="trimming.html">Тримминг</a>
+          <div class="next-links">
+                        <a class="btn btn-secondary btn-sm" href="gigienicheskij-gruming.html">Гигиена</a>
+            <a class="btn btn-secondary btn-sm" href="ekspress-linka.html">Линька</a>
             <a class="btn btn-secondary btn-sm" href="spa-uhod.html">SPA</a>
           </div>
         </div>
@@ -382,6 +379,6 @@
     <p>Сайт использует cookies. <a href="kontakty.html#legal-cookies">Политика cookies</a></p>
     <button class="btn btn-sm" type="button" id="cookie-ok">Принять</button>
   </div>
-  <script src="site.js?v=5" defer></script>
+  <script src="site.js?v=10" defer></script>
 </body>
 </html>
