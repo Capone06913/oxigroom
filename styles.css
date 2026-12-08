@@ -3171,6 +3171,26 @@ body.hands-lb-open {
   object-fit: cover;
 }
 
+.service-hero.dogs-text .service-hero-gallery--single {
+  grid-template-columns: 1fr;
+  aspect-ratio: auto;
+  height: auto;
+  align-self: start;
+}
+
+.service-hero.dogs-text .service-hero-gallery--single > img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+  object-position: center;
+}
+
+.service-hero.dogs-text .service-hero-stack img:only-child {
+  grid-row: 1 / span 2;
+  aspect-ratio: auto;
+}
+
 .service-hero.dogs-text h1 {
   margin-bottom: 20px;
   font-size: clamp(40px, 5vw, 68px);
