@@ -2993,6 +2993,18 @@ body.hands-lb-open {
   line-height: 1.55;
 }
 
+.faq a[href^="tel:"] {
+  color: var(--primary);
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  white-space: nowrap;
+}
+
+.faq a[href^="tel:"]:hover {
+  color: var(--primary-hover);
+}
+
 /* ===== YANDEX REVIEWS ===== */
 .reviews-shell {
   background: var(--surface-white);
