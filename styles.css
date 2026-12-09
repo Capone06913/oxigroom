@@ -3505,6 +3505,30 @@ body.hands-lb-open {
   padding-top: 18px;
 }
 
+.dogs-notes.cats-notes .detail-grid {
+  align-items: stretch;
+}
+
+.dogs-notes.cats-notes .panel-in .check-list,
+.dogs-notes.cats-notes .panel-not .check-list {
+  flex: 1;
+  align-content: space-between;
+  gap: 10px;
+}
+
+.dogs-notes.cats-notes .detail-grid .next-links {
+  margin-top: auto;
+  padding-top: 18px;
+  justify-content: space-evenly;
+}
+
+.dogs-notes.cats-notes .next-links .btn {
+  flex: 0 0 auto;
+  width: max-content;
+  min-width: 168px;
+  max-width: 180px;
+}
+
 .panel-in {
   background: var(--surface);
   border: 1px solid var(--line);
