@@ -3454,6 +3454,13 @@ body.hands-lb-open {
   max-width: none;
 }
 
+.dogs-notes.gigiena-notes .panel-in .check-list,
+.dogs-notes.gigiena-notes .panel-not .check-list {
+  flex: 1;
+  align-content: space-between;
+  gap: 10px;
+}
+
 .service-hero h1 {
   margin: 0 0 16px;
   font-size: clamp(36px, 4.2vw, 58px);
