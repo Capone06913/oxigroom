@@ -3459,7 +3459,9 @@ body.hands-lb-open {
 .dogs-notes.spa-notes .panel-in .check-list,
 .dogs-notes.spa-notes .panel-not .check-list,
 .dogs-notes.trimming-notes .panel-in .check-list,
-.dogs-notes.trimming-notes .panel-not .check-list {
+.dogs-notes.trimming-notes .panel-not .check-list,
+.dogs-notes.linka-notes .panel-in .check-list,
+.dogs-notes.linka-notes .panel-not .check-list {
   flex: 1;
   align-content: space-between;
   gap: 10px;
