@@ -3668,6 +3668,10 @@ body.hands-lb-open {
   align-items: stretch;
 }
 
+.school-notes .detail-grid {
+  grid-template-columns: 1fr 1fr;
+}
+
 .detail-grid:has(.panel-not .next-links) .panel-in,
 .detail-grid:has(.panel-not .next-links) .panel-not {
   display: flex;
@@ -4001,11 +4005,11 @@ a.breed-card:hover {
 @media (min-width: 1101px) {
   .info-cards--3 {
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    align-items: start;
+    align-items: stretch;
   }
 
   .info-cards--3 .info-card {
-    height: auto;
+    height: 100%;
   }
 }
 
@@ -4105,6 +4109,16 @@ a.breed-card:hover {
   color: var(--ink-muted);
 }
 
+.format-detail-card .link-row {
+  margin-top: auto;
+}
+
+@media (min-width: 721px) {
+  .formats-detail-grid .format-detail-card:last-child {
+    grid-column: 1 / -1;
+  }
+}
+
 .contact-cards {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -4200,7 +4214,8 @@ a.breed-card:hover {
   align-items: end;
   width: 100%;
   gap: 8px;
-  margin-top: 16px;
+  margin-top: auto;
+  padding-top: 16px;
 }
 
 .fit-paws--under {
@@ -4450,6 +4465,7 @@ a.breed-card:hover {
 
   .school,
   .detail-grid,
+  .school-notes .detail-grid,
   .service-hero,
   .contact-cards,
   .service-hero.dogs-text,
