@@ -3670,6 +3670,9 @@ body.hands-lb-open {
 
 .school-notes .detail-grid {
   grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  column-gap: 20px;
+  row-gap: 0;
 }
 
 .detail-grid:has(.panel-not .next-links) .panel-in,
@@ -3681,6 +3684,25 @@ body.hands-lb-open {
 .detail-grid:has(.panel-not .next-links) .next-links {
   margin-top: auto;
   padding-top: 18px;
+}
+
+.school-notes .detail-grid:has(.panel-not .next-links) > .panel-in,
+.school-notes .detail-grid:has(.panel-not .next-links) > .panel-not {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: subgrid;
+  grid-row: 1 / span 3;
+}
+
+.school-notes .detail-grid .check-list {
+  align-content: space-between;
+  height: 100%;
+}
+
+.school-notes .detail-grid:has(.panel-not .next-links) .next-links {
+  justify-content: space-evenly;
+  align-items: flex-end;
+  margin-top: 0;
 }
 
 .dogs-notes.cats-notes .detail-grid {
@@ -4471,6 +4493,22 @@ a.breed-card:hover {
   .service-hero.dogs-text,
   .dogs-notes .detail-grid {
     grid-template-columns: 1fr;
+  }
+
+  .school-notes .detail-grid {
+    grid-template-rows: none;
+  }
+
+  .school-notes .detail-grid:has(.panel-not .next-links) > .panel-in,
+  .school-notes .detail-grid:has(.panel-not .next-links) > .panel-not {
+    display: flex;
+    flex-direction: column;
+    grid-row: auto;
+  }
+
+  .school-notes .detail-grid .check-list {
+    height: auto;
+    align-content: start;
   }
 
   .service-hero-gallery {

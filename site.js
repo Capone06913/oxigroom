@@ -467,6 +467,38 @@
 })();
 
 (function () {
+  function syncSchoolRows() {
+    var grids = document.querySelectorAll('.school-notes .detail-grid');
+    var desktop = window.matchMedia('(min-width: 1101px)').matches;
+    grids.forEach(function (grid) {
+      var left = grid.querySelectorAll('.panel-in .check-list li');
+      var right = grid.querySelectorAll('.panel-not .check-list li');
+      var i;
+      for (i = 0; i < left.length; i++) left[i].style.minHeight = '';
+      for (i = 0; i < right.length; i++) right[i].style.minHeight = '';
+      if (!desktop) return;
+      var count = Math.min(left.length, right.length);
+      for (i = 0; i < count; i++) {
+        var height = Math.max(left[i].getBoundingClientRect().height, right[i].getBoundingClientRect().height);
+        left[i].style.minHeight = height + 'px';
+        right[i].style.minHeight = height + 'px';
+      }
+    });
+  }
+
+  function scheduleSchoolRows() {
+    window.requestAnimationFrame(syncSchoolRows);
+  }
+
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(scheduleSchoolRows);
+  } else {
+    scheduleSchoolRows();
+  }
+  window.addEventListener('resize', scheduleSchoolRows);
+})();
+
+(function () {
   document.querySelectorAll('.faq').forEach(function (root) {
     root.querySelectorAll('details').forEach(function (item) {
       item.addEventListener('toggle', function () {
